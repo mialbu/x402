@@ -5,7 +5,7 @@ description: "Community packages that read or write x402 protocol extensions or 
 
 Extensions are a canonical x402 concept introduced in [x402 v2](https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md). Resource servers advertise supported extensions on `PaymentRequired`, clients echo them on `PaymentPayload`, and normative extension definitions live under [specs/extensions](https://github.com/x402-foundation/x402/tree/main/specs/extensions).
 
-The tables below split community packages by whether they touch the `extensions` field on x402 wire payloads.
+The tables below split community packages by whether they touch the `extensions` field on x402 wire payloads. Additions must meet the [listing criteria](/dev-tools/overview#listing-criteria).
 
 ## Interoperable x402 extensions
 
@@ -20,7 +20,7 @@ Packages that **read or write** the `extensions` property on x402 payloads (`Pay
 
 ## Third-party utilities
 
-Tools that **never touch** `extensions` on x402 payloads—pre-payment guards, fetch wrappers, monitoring middleware, standalone paid verification endpoints, or verification of detached signed artifacts without reading the payload `extensions` bag.
+Tools that **never touch** `extensions` on x402 payloads—pre-payment guards, fetch wrappers, monitoring middleware, or verification of detached signed artifacts without reading the payload `extensions` bag.
 
 | Name | Description | Languages | Links |
 | ---- | ----------- | --------- | ----- |

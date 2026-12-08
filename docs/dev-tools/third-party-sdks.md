@@ -3,6 +3,8 @@ title: "Third-Party SDKs"
 description: "Community-maintained x402 SDKs."
 ---
 
+Additions must meet the [listing criteria](/dev-tools/overview#listing-criteria).
+
 | Name | Description | Languages | Links |
 | ---- | ----------- | --------- | ----- |
 | [Mogami](https://mogami.gitbook.io/mogami) | Java x402 stack | Java | [GitHub](https://github.com/mogami-tech/) |

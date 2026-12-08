@@ -10,6 +10,7 @@ x402 welcomes contributions of schemes, middleware, new chain support, and more.
 - [Contributing Workflow](#contributing-workflow)
 - [Changelog Tooling](#changelog-tooling)
 - [Commit Signing](#commit-signing)
+- [Third-Party Listings](#third-party-listings)
 - [Getting Help](#getting-help)
 
 ## AI-Assisted Contributions
@@ -294,6 +295,10 @@ examples/
 ```
 
 When adding a new example, follow the patterns in the language-specific guide.
+
+## Third-Party Listings
+
+Third-party SDKs, extensions, utilities and facilitators are listed in [`docs/dev-tools/`](docs/dev-tools/). A listing must meet the [listing criteria](docs/dev-tools/overview.md#listing-criteria). A request for a tool that does not meet them is closed with a reference to the criterion.
 
 ## Getting Help
 
