@@ -24,6 +24,10 @@
 #   @x402-foundation/near        — NEAR network maintainers
 #   @x402-foundation/tvm         — TVM (TON) network maintainers
 #   @x402-foundation/xrpl        — XRPL network maintainers
+#
+#   Every rule owned by a language, network or area team also names
+#   @x402-foundation/core as fallback owner, until that team has members with
+#   access to this repository.
 
 # ─────────────────────────────────────────────────────────────────────────────
 # 1. Repo-wide meta
@@ -79,7 +83,7 @@
 # ─────────────────────────────────────────────────────────────────────────────
 # 6. Site (x402.org)
 # ─────────────────────────────────────────────────────────────────────────────
-/typescript/site/                          @x402-foundation/site
+/typescript/site/                          @x402-foundation/site @x402-foundation/core
 
 # ─────────────────────────────────────────────────────────────────────────────
 # 7. Python (shared / cross-network)
@@ -110,8 +114,8 @@
 # ─────────────────────────────────────────────────────────────────────────────
 # 9. Java
 # ─────────────────────────────────────────────────────────────────────────────
-/java/                                     @x402-foundation/java
-/.github/workflows/java.yml                @x402-foundation/java
+/java/                                     @x402-foundation/java @x402-foundation/core
+/.github/workflows/java.yml                @x402-foundation/java @x402-foundation/core
 
 # ─────────────────────────────────────────────────────────────────────────────
 # 10. Examples (cross-network; no per-network slicing)
@@ -131,94 +135,94 @@
 # ╚═══════════════════════════════════════════════════════════════════════════╝
 
 # ── EVM ───────────────────────────────────────────────────────────────────────
-/contracts/evm/                                                            @x402-foundation/evm
-/specs/schemes/**/scheme_*_evm.md                                          @x402-foundation/evm
-/specs/extensions/eip2612_gas_sponsoring.md                               @x402-foundation/evm
-/specs/extensions/erc20_gas_sponsoring.md                                 @x402-foundation/evm
-/typescript/packages/mechanisms/evm/                                      @x402-foundation/evm
-/typescript/packages/extensions/src/eip2612-gas-sponsoring/                 @x402-foundation/evm
-/typescript/packages/extensions/src/erc20-approval-gas-sponsoring/        @x402-foundation/evm
-/typescript/packages/http/paywall/src/evm/                                @x402-foundation/evm
-/go/mechanisms/evm/                                                       @x402-foundation/evm
-/go/signers/evm/                                                          @x402-foundation/evm
-/go/extensions/eip2612gassponsor/                                         @x402-foundation/evm
-/go/extensions/erc20approvalgassponsor/                                   @x402-foundation/evm
-/go/http/evm_paywall_template.go                                          @x402-foundation/evm
-/python/x402/mechanisms/evm/                                              @x402-foundation/evm
-/python/x402/extensions/eip2612_gas_sponsoring/                           @x402-foundation/evm
-/python/x402/extensions/erc20_approval_gas_sponsoring/                    @x402-foundation/evm
-/python/x402/http/paywall/evm_paywall_template.py                         @x402-foundation/evm
-/python/x402/tests/unit/mechanisms/evm/                                   @x402-foundation/evm
-/.github/workflows/publish_npm_scoped_x402_evm.yml                        @x402-foundation/evm
+/contracts/evm/                                                            @x402-foundation/evm @x402-foundation/core
+/specs/schemes/**/scheme_*_evm.md                                          @x402-foundation/evm @x402-foundation/core
+/specs/extensions/eip2612_gas_sponsoring.md                               @x402-foundation/evm @x402-foundation/core
+/specs/extensions/erc20_gas_sponsoring.md                                 @x402-foundation/evm @x402-foundation/core
+/typescript/packages/mechanisms/evm/                                      @x402-foundation/evm @x402-foundation/core
+/typescript/packages/extensions/src/eip2612-gas-sponsoring/                 @x402-foundation/evm @x402-foundation/core
+/typescript/packages/extensions/src/erc20-approval-gas-sponsoring/        @x402-foundation/evm @x402-foundation/core
+/typescript/packages/http/paywall/src/evm/                                @x402-foundation/evm @x402-foundation/core
+/go/mechanisms/evm/                                                       @x402-foundation/evm @x402-foundation/core
+/go/signers/evm/                                                          @x402-foundation/evm @x402-foundation/core
+/go/extensions/eip2612gassponsor/                                         @x402-foundation/evm @x402-foundation/core
+/go/extensions/erc20approvalgassponsor/                                   @x402-foundation/evm @x402-foundation/core
+/go/http/evm_paywall_template.go                                          @x402-foundation/evm @x402-foundation/core
+/python/x402/mechanisms/evm/                                              @x402-foundation/evm @x402-foundation/core
+/python/x402/extensions/eip2612_gas_sponsoring/                           @x402-foundation/evm @x402-foundation/core
+/python/x402/extensions/erc20_approval_gas_sponsoring/                    @x402-foundation/evm @x402-foundation/core
+/python/x402/http/paywall/evm_paywall_template.py                         @x402-foundation/evm @x402-foundation/core
+/python/x402/tests/unit/mechanisms/evm/                                   @x402-foundation/evm @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_evm.yml                        @x402-foundation/evm @x402-foundation/core
 
 # ── SVM (Solana) ──────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_svm.md                                          @x402-foundation/svm
-/typescript/packages/mechanisms/svm/                                      @x402-foundation/svm
-/typescript/packages/http/paywall/src/svm/                                @x402-foundation/svm
-/go/mechanisms/svm/                                                       @x402-foundation/svm
-/go/signers/svm/                                                          @x402-foundation/svm
-/go/http/svm_paywall_template.go                                          @x402-foundation/svm
-/python/x402/mechanisms/svm/                                              @x402-foundation/svm
-/python/x402/http/paywall/svm_paywall_template.py                         @x402-foundation/svm
-/python/x402/tests/unit/mechanisms/svm/                                   @x402-foundation/svm
-/.github/workflows/publish_npm_scoped_x402_svm.yml                        @x402-foundation/svm
+/specs/schemes/**/scheme_*_svm.md                                          @x402-foundation/svm @x402-foundation/core
+/typescript/packages/mechanisms/svm/                                      @x402-foundation/svm @x402-foundation/core
+/typescript/packages/http/paywall/src/svm/                                @x402-foundation/svm @x402-foundation/core
+/go/mechanisms/svm/                                                       @x402-foundation/svm @x402-foundation/core
+/go/signers/svm/                                                          @x402-foundation/svm @x402-foundation/core
+/go/http/svm_paywall_template.go                                          @x402-foundation/svm @x402-foundation/core
+/python/x402/mechanisms/svm/                                              @x402-foundation/svm @x402-foundation/core
+/python/x402/http/paywall/svm_paywall_template.py                         @x402-foundation/svm @x402-foundation/core
+/python/x402/tests/unit/mechanisms/svm/                                   @x402-foundation/svm @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_svm.yml                        @x402-foundation/svm @x402-foundation/core
 
 # ── Stellar ───────────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_stellar.md                                     @x402-foundation/stellar
-/typescript/packages/mechanisms/stellar/                                  @x402-foundation/stellar
-/.github/workflows/publish_npm_scoped_x402_stellar.yml                    @x402-foundation/stellar
+/specs/schemes/**/scheme_*_stellar.md                                     @x402-foundation/stellar @x402-foundation/core
+/typescript/packages/mechanisms/stellar/                                  @x402-foundation/stellar @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_stellar.yml                    @x402-foundation/stellar @x402-foundation/core
 
 # ── Aptos ─────────────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_aptos.md                                       @x402-foundation/aptos
-/typescript/packages/mechanisms/aptos/                                    @x402-foundation/aptos
-/.github/workflows/publish_npm_scoped_x402_aptos.yml                      @x402-foundation/aptos
+/specs/schemes/**/scheme_*_aptos.md                                       @x402-foundation/aptos @x402-foundation/core
+/typescript/packages/mechanisms/aptos/                                    @x402-foundation/aptos @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_aptos.yml                      @x402-foundation/aptos @x402-foundation/core
 
 # ── AVM (Avalanche) ───────────────────────────────────────────────────────────
-/typescript/packages/mechanisms/avm/                                      @x402-foundation/avm
-/typescript/packages/http/paywall/src/avm/                                 @x402-foundation/avm
-/python/x402/http/paywall/avm_paywall_template.py                         @x402-foundation/avm
-/.github/workflows/publish_npm_scoped_x402_avm.yml                        @x402-foundation/avm
+/typescript/packages/mechanisms/avm/                                      @x402-foundation/avm @x402-foundation/core
+/typescript/packages/http/paywall/src/avm/                                 @x402-foundation/avm @x402-foundation/core
+/python/x402/http/paywall/avm_paywall_template.py                         @x402-foundation/avm @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_avm.yml                        @x402-foundation/avm @x402-foundation/core
 
 # ── Cardano ───────────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_cardano.md                                     @x402-foundation/cardano
-/typescript/packages/mechanisms/cardano/                                  @x402-foundation/cardano
-/.github/workflows/publish_npm_scoped_x402_cardano.yml                    @x402-foundation/cardano
+/specs/schemes/**/scheme_*_cardano.md                                     @x402-foundation/cardano @x402-foundation/core
+/typescript/packages/mechanisms/cardano/                                  @x402-foundation/cardano @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_cardano.yml                    @x402-foundation/cardano @x402-foundation/core
 
 # ── Casper ────────────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_casper.md                                      @x402-foundation/casper
-/typescript/packages/mechanisms/casper/                                     @x402-foundation/casper
-/go/mechanisms/casper/                                                    @x402-foundation/casper
-/go/signers/casper/                                                       @x402-foundation/casper
-/.github/workflows/publish_npm_scoped_x402_casper.yml                 @x402-foundation/casper
+/specs/schemes/**/scheme_*_casper.md                                      @x402-foundation/casper @x402-foundation/core
+/typescript/packages/mechanisms/casper/                                     @x402-foundation/casper @x402-foundation/core
+/go/mechanisms/casper/                                                    @x402-foundation/casper @x402-foundation/core
+/go/signers/casper/                                                       @x402-foundation/casper @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_casper.yml                 @x402-foundation/casper @x402-foundation/core
 
 # ── Concordium ────────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_concordium.md                                  @x402-foundation/concordium
-/typescript/packages/mechanisms/concordium/                               @x402-foundation/concordium
-/.github/workflows/publish_npm_scoped_x402_concordium.yml                 @x402-foundation/concordium
+/specs/schemes/**/scheme_*_concordium.md                                  @x402-foundation/concordium @x402-foundation/core
+/typescript/packages/mechanisms/concordium/                               @x402-foundation/concordium @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_concordium.yml                 @x402-foundation/concordium @x402-foundation/core
 
 # ── Hedera ────────────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_hedera.md                                      @x402-foundation/hedera
-/typescript/packages/mechanisms/hedera/                                     @x402-foundation/hedera
-/.github/workflows/publish_npm_scoped_x402_hedera.yml                     @x402-foundation/hedera
+/specs/schemes/**/scheme_*_hedera.md                                      @x402-foundation/hedera @x402-foundation/core
+/typescript/packages/mechanisms/hedera/                                     @x402-foundation/hedera @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_hedera.yml                     @x402-foundation/hedera @x402-foundation/core
 
 # ── Keeta ─────────────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_keeta.md                                       @x402-foundation/keeta
-/typescript/packages/mechanisms/keeta/                                    @x402-foundation/keeta
-/.github/workflows/publish_npm_scoped_x402_keeta.yml                      @x402-foundation/keeta
+/specs/schemes/**/scheme_*_keeta.md                                       @x402-foundation/keeta @x402-foundation/core
+/typescript/packages/mechanisms/keeta/                                    @x402-foundation/keeta @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_keeta.yml                      @x402-foundation/keeta @x402-foundation/core
 
 # ── NEAR ──────────────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_near.md                                        @x402-foundation/near
-/typescript/packages/mechanisms/near/                                       @x402-foundation/near
-/.github/workflows/publish_npm_scoped_x402_near.yml                       @x402-foundation/near
+/specs/schemes/**/scheme_*_near.md                                        @x402-foundation/near @x402-foundation/core
+/typescript/packages/mechanisms/near/                                       @x402-foundation/near @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_near.yml                       @x402-foundation/near @x402-foundation/core
 
 # ── TVM (TON; spec slug is `ton`, package slug is `tvm`) ──────────────────────
-/specs/schemes/**/scheme_*_ton.md                                         @x402-foundation/tvm
-/typescript/packages/mechanisms/tvm/                                      @x402-foundation/tvm
-/python/x402/mechanisms/tvm/                                              @x402-foundation/tvm
-/python/x402/tests/unit/mechanisms/tvm/                                   @x402-foundation/tvm
-/.github/workflows/publish_npm_scoped_x402_tvm.yml                        @x402-foundation/tvm
+/specs/schemes/**/scheme_*_ton.md                                         @x402-foundation/tvm @x402-foundation/core
+/typescript/packages/mechanisms/tvm/                                      @x402-foundation/tvm @x402-foundation/core
+/python/x402/mechanisms/tvm/                                              @x402-foundation/tvm @x402-foundation/core
+/python/x402/tests/unit/mechanisms/tvm/                                   @x402-foundation/tvm @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_tvm.yml                        @x402-foundation/tvm @x402-foundation/core
 
 # ── XRPL ──────────────────────────────────────────────────────────────────────
-/specs/schemes/**/scheme_*_xrpl.md                                        @x402-foundation/xrpl
-/typescript/packages/mechanisms/xrpl/                                       @x402-foundation/xrpl
-/.github/workflows/publish_npm_scoped_x402_xrpl.yml                       @x402-foundation/xrpl
+/specs/schemes/**/scheme_*_xrpl.md                                        @x402-foundation/xrpl @x402-foundation/core
+/typescript/packages/mechanisms/xrpl/                                       @x402-foundation/xrpl @x402-foundation/core
+/.github/workflows/publish_npm_scoped_x402_xrpl.yml                       @x402-foundation/xrpl @x402-foundation/core
